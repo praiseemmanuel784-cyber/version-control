@@ -1,0 +1,40 @@
+2026-06-12 13:00:36.421 UTC [5312] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-12 13:00:36.422 UTC [5312] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-12 13:00:36.428 UTC [5312] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-12 13:00:36.434 UTC [5312] LOG:  database system is shut down
+2026-06-12 13:00:56.387 UTC [5537] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-12 13:00:56.391 UTC [5537] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-12 13:00:56.395 UTC [5537] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-06-12 13:00:56.414 UTC [5540] LOG:  database system was shut down at 2026-06-12 13:00:34 UTC
+2026-06-12 13:00:56.435 UTC [5537] LOG:  database system is ready to accept connections
+2026-06-12 13:00:58.569 UTC [5574] FATAL:  database "user" does not exist
+2026-06-12 13:01:03.397 UTC [5685] LOG:  invalid length of startup packet
+2026-06-12 13:01:03.436 UTC [5686] LOG:  invalid length of startup packet
+2026-06-12 13:01:12.459 UTC [5840] FATAL:  role "postgres" does not exist
+2026-06-12 13:01:30.052 UTC [6178] FATAL:  role "postgres" does not exist
+2026-06-12 13:01:56.467 UTC [6567] FATAL:  role "postgres" does not exist
+2026-06-12 13:02:32.427 UTC [7226] FATAL:  role "postgres" does not exist
+2026-06-12 13:04:02.803 UTC [8561] FATAL:  role "postgres" does not exist
+2026-06-12 13:04:13.311 UTC [8768] FATAL:  role "postgres" does not exist
+2026-06-12 13:04:16.151 UTC [8839] FATAL:  role "postgres" does not exist
+2026-06-12 13:05:56.516 UTC [5538] LOG:  checkpoint starting: time
+2026-06-12 13:07:17.845 UTC [11499] FATAL:  database "user" does not exist
+2026-06-12 13:07:40.536 UTC [5538] LOG:  checkpoint complete: wrote 1031 buffers (6.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=103.954 s, sync=0.045 s, total=104.026 s; sync files=342, longest=0.003 s, average=0.001 s; distance=4837 kB, estimate=4837 kB; lsn=0/1A09640, redo lsn=0/1A09608
+2026-06-12 13:26:27.559 UTC [20773] FATAL:  database "user" does not exist
+2026-06-12 13:32:18.381 UTC [24775] FATAL:  database "user" does not exist
+2026-06-19 19:03:54.673 UTC [109] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-19 19:03:54.675 UTC [109] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-19 19:03:54.679 UTC [109] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-19 19:03:54.681 UTC [109] LOG:  database system is shut down
+2026-06-19 19:15:19.388 UTC [2758] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-19 19:15:19.392 UTC [2758] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-19 19:15:19.394 UTC [2758] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-19 19:15:19.396 UTC [2758] LOG:  database system is shut down
+2026-06-19 19:15:53.671 UTC [2928] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-19 19:15:53.671 UTC [2928] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-19 19:15:53.674 UTC [2928] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-19 19:15:53.676 UTC [2928] LOG:  database system is shut down
+2026-06-19 19:18:19.775 UTC [3431] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-19 19:18:19.775 UTC [3431] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-19 19:18:19.778 UTC [3431] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-19 19:18:19.780 UTC [3431] LOG:  database system is shut down
