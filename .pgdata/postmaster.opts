@@ -1,1 +1,1 @@
-/usr/bin/postgres "-D" "/home/user/praiseken/.pgdata"
+/usr/bin/postgres "-D" ".pgdata"

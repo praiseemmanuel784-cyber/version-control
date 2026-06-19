@@ -40,6 +40,7 @@ model Post {
   image     String?
   video     String?
   type      PostType @default(POST)
+  category  String?
 
   authorId String
   author   User   @relation(fields: [authorId], references: [id])

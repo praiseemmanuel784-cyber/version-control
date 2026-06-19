@@ -5,7 +5,7 @@ import { auth } from "@/lib/auth"
 import { PostType } from "@prisma/client"
 import { revalidatePath } from "next/cache"
 
-const PAGE_SIZE = 5
+const PAGE_SIZE = 20
 
 export type ReelData = {
   id: string
@@ -20,11 +20,8 @@ export type ReelData = {
 }
 
 export async function getReelsPage(cursor?: string) {
-  const reels = await prisma.post.findMany({
-    take: PAGE_SIZE + 1,
-    ...(cursor ? { skip: 1, cursor: { id: cursor } } : {}),
+  const allReels = await prisma.post.findMany({
     where: { type: PostType.REEL },
-    orderBy: { createdAt: "desc" },
     include: {
       author: { select: { id: true, name: true, username: true, image: true } },
       likes: { select: { userId: true } },
@@ -32,9 +29,17 @@ export async function getReelsPage(cursor?: string) {
     },
   })
 
-  const hasMore = reels.length > PAGE_SIZE
-  const items = hasMore ? reels.slice(0, PAGE_SIZE) : reels
-  const nextCursor = hasMore ? items[items.length - 1].id : null
+  for (let i = allReels.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[allReels[i], allReels[j]] = [allReels[j], allReels[i]]
+  }
+
+  const offset = cursor ? parseInt(cursor, 10) : 0
+  const items = allReels.slice(offset, offset + PAGE_SIZE)
+  const nextCursor =
+    offset + PAGE_SIZE < allReels.length
+      ? String(offset + PAGE_SIZE)
+      : null
 
   const serialized: ReelData[] = items.map((reel) => ({
     id: reel.id,
