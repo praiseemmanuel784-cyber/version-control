@@ -148,3 +148,75 @@
 2026-06-19 21:57:15.941 UTC [10964] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.303 s, sync=0.004 s, total=0.319 s; sync files=2, longest=0.004 s, average=0.002 s; distance=3 kB, estimate=90 kB; lsn=0/1A457E0, redo lsn=0/1A457A8
 2026-06-19 22:22:22.187 UTC [64186] LOG:  invalid length of startup packet
 2026-06-19 22:22:22.213 UTC [64187] LOG:  invalid length of startup packet
+2026-06-20 08:42:04.260 UTC [111] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 08:42:04.291 UTC [111] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 08:42:04.295 UTC [111] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-20 08:42:04.297 UTC [111] LOG:  database system is shut down
+2026-06-20 08:42:51.089 UTC [635] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 08:42:51.090 UTC [635] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 08:42:51.095 UTC [635] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-20 08:42:51.098 UTC [635] LOG:  database system is shut down
+2026-06-20 08:43:16.900 UTC [812] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 08:43:16.900 UTC [812] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 08:43:16.903 UTC [812] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-20 08:43:16.907 UTC [812] LOG:  database system is shut down
+2026-06-20 08:45:37.016 UTC [1985] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 08:45:37.016 UTC [1985] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 08:45:37.021 UTC [1985] FATAL:  could not create lock file "/run/postgresql/.s.PGSQL.5432.lock": No such file or directory
+2026-06-20 08:45:37.024 UTC [1985] LOG:  database system is shut down
+2026-06-20 08:46:02.946 UTC [2357] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 08:46:02.946 UTC [2357] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 08:46:02.951 UTC [2357] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-06-20 08:46:02.962 UTC [2360] LOG:  database system was interrupted; last known up at 2026-06-19 21:57:15 UTC
+2026-06-20 08:46:03.103 UTC [2360] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-06-20 08:46:03.113 UTC [2360] LOG:  redo starts at 0/1A457A8
+2026-06-20 08:46:03.113 UTC [2360] LOG:  invalid record length at 0/1A45890: expected at least 24, got 0
+2026-06-20 08:46:03.113 UTC [2360] LOG:  redo done at 0/1A45858 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-06-20 08:46:03.124 UTC [2358] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-06-20 08:46:03.151 UTC [2358] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.005 s, sync=0.004 s, total=0.030 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/1A45890, redo lsn=0/1A45890
+2026-06-20 08:46:03.163 UTC [2357] LOG:  database system is ready to accept connections
+2026-06-20 08:46:06.461 UTC [2435] LOG:  invalid length of startup packet
+2026-06-20 08:46:06.483 UTC [2436] LOG:  invalid length of startup packet
+2026-06-20 08:50:25.191 UTC [5179] FATAL:  database "user" does not exist
+2026-06-20 09:14:21.439 UTC [17406] FATAL:  database "user" does not exist
+2026-06-20 09:33:33.465 UTC [27456] FATAL:  database "user" does not exist
+2026-06-20 09:42:15.208 UTC [32105] FATAL:  database "user" does not exist
+2026-06-20 09:51:04.379 UTC [2358] LOG:  checkpoint starting: time
+2026-06-20 09:51:04.957 UTC [2358] LOG:  checkpoint complete: wrote 6 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.557 s, sync=0.006 s, total=0.583 s; sync files=6, longest=0.005 s, average=0.001 s; distance=2 kB, estimate=2 kB; lsn=0/1A463C8, redo lsn=0/1A46390
+2026-06-20 19:13:08.125 UTC [112] LOG:  starting PostgreSQL 16.9 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 13.3.0, 64-bit
+2026-06-20 19:13:08.166 UTC [112] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-20 19:13:08.169 UTC [112] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+2026-06-20 19:13:08.179 UTC [115] LOG:  database system was interrupted; last known up at 2026-06-20 09:51:04 UTC
+2026-06-20 19:13:08.331 UTC [115] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-06-20 19:13:08.359 UTC [115] LOG:  redo starts at 0/1A46390
+2026-06-20 19:13:08.359 UTC [115] LOG:  invalid record length at 0/1A46478: expected at least 24, got 0
+2026-06-20 19:13:08.359 UTC [115] LOG:  redo done at 0/1A46440 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-06-20 19:13:08.382 UTC [113] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-06-20 19:13:08.400 UTC [113] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.002 s, total=0.021 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/1A46478, redo lsn=0/1A46478
+2026-06-20 19:13:08.408 UTC [112] LOG:  database system is ready to accept connections
+2026-06-20 19:17:43.472 UTC [595] LOG:  invalid length of startup packet
+2026-06-20 19:17:43.528 UTC [599] LOG:  invalid length of startup packet
+2026-06-20 19:17:44.157 UTC [636] FATAL:  database "user" does not exist
+2026-06-20 19:18:23.639 UTC [1045] FATAL:  database "user" does not exist
+2026-06-20 19:21:39.464 UTC [2496] FATAL:  database "user" does not exist
+2026-06-20 19:21:43.176 UTC [2587] FATAL:  database "user" does not exist
+2026-06-20 19:23:56.590 UTC [3704] FATAL:  database "user" does not exist
+2026-06-20 19:27:19.073 UTC [5928] FATAL:  database "user" does not exist
+2026-06-20 19:30:27.440 UTC [6976] FATAL:  database "user" does not exist
+2026-06-20 19:36:31.676 UTC [8676] LOG:  invalid length of startup packet
+2026-06-20 19:36:31.687 UTC [8677] LOG:  invalid length of startup packet
+2026-06-20 19:37:49.345 UTC [9247] FATAL:  database "user" does not exist
+2026-06-20 19:40:34.304 UTC [10544] FATAL:  database "user" does not exist
+2026-06-20 19:40:35.370 UTC [10570] FATAL:  database "user" does not exist
+2026-06-20 19:40:57.817 UTC [10836] FATAL:  database "user" does not exist
+2026-06-20 19:41:41.401 UTC [11348] FATAL:  database "user" does not exist
+2026-06-20 19:43:52.298 UTC [12704] FATAL:  database "user" does not exist
+2026-06-20 19:45:37.632 UTC [13750] FATAL:  database "user" does not exist
+2026-06-20 20:03:09.363 UTC [113] LOG:  checkpoint starting: time
+2026-06-20 20:03:10.089 UTC [113] LOG:  checkpoint complete: wrote 8 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.709 s, sync=0.005 s, total=0.731 s; sync files=6, longest=0.004 s, average=0.001 s; distance=10 kB, estimate=10 kB; lsn=0/1A48D98, redo lsn=0/1A48D60
+2026-06-20 20:08:09.182 UTC [113] LOG:  checkpoint starting: time
+2026-06-20 20:08:09.904 UTC [113] LOG:  checkpoint complete: wrote 8 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.706 s, sync=0.006 s, total=0.723 s; sync files=7, longest=0.005 s, average=0.001 s; distance=17 kB, estimate=17 kB; lsn=0/1A4D348, redo lsn=0/1A4D310
+2026-06-20 20:18:10.101 UTC [113] LOG:  checkpoint starting: time
+2026-06-20 20:18:11.641 UTC [113] LOG:  checkpoint complete: wrote 16 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.512 s, sync=0.004 s, total=1.540 s; sync files=12, longest=0.003 s, average=0.001 s; distance=7 kB, estimate=16 kB; lsn=0/1A4F300, redo lsn=0/1A4F2C8
+2026-06-20 20:23:10.731 UTC [113] LOG:  checkpoint starting: time
+2026-06-20 20:23:11.351 UTC [113] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.605 s, sync=0.005 s, total=0.620 s; sync files=7, longest=0.004 s, average=0.001 s; distance=9 kB, estimate=15 kB; lsn=0/1A51940, redo lsn=0/1A51908

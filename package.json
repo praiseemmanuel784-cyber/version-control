@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "pg:start": "pg_isready -q -h localhost 2>/dev/null || pg_ctl -D .pgdata -l .pgdata/logfile start 2>/dev/null",
-    "dev": "npm run pg:start && next dev",
+    "pg:start": "mkdir -p /run/postgresql && pg_isready -q -h localhost 2>/dev/null || pg_ctl -D .pgdata -l .pgdata/logfile start 2>/dev/null",
+    "dev": "next dev",
     "build": "next build",
     "start": "npm run pg:start && next start",
     "lint": "eslint",
